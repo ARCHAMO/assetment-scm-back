@@ -1,0 +1,5 @@
+export enum EProcess {
+    ASSET = 'ASSET',
+    SYNC_CUSTOMER = 'SYNC_CUSTOMER',
+    SYNC_PRODUCTS = 'SYNC_PRODUCTS',
+}

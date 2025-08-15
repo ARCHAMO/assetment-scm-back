@@ -1,0 +1,20 @@
+{
+  "moduleFileExtensions": [
+    "js",
+    "json",
+    "ts"
+  ],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "moduleNameMapper": {
+    "^@DTOs/(.*)$": "<rootDir>/../src/common/dto/$1",
+    "^@SCHEMAS/(.*)$": "<rootDir>/../src/common/schemas/$1",
+    "^@ENUM/(.*)$": "<rootDir>/../src/common/enum/$1",
+    "^@SERVICES/(.*)$": "<rootDir>/../src/common/services/$1",
+    "^@UTILS/(.*)$": "<rootDir>/../src/common/utils/$1"
+  }
+}
